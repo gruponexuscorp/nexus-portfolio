@@ -4,7 +4,7 @@
 
 Software registrado no INPI sob o número BR512026010193-0. Desenvolvido com base nos requisitos da Portaria MTP nº 671/2021 para o modelo REP-P.
 
-![Telas de entrada, registro e espelho de ponto](../imagens/ponto-app.png)
+![Tela de entrada e tela de registro de ponto](../imagens/ponto-app.png)
 
 ## O problema
 

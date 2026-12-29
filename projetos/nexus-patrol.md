@@ -2,7 +2,7 @@
 
 **Gestão de rondas e segurança patrimonial.** [Ver na Google Play](https://play.google.com/store/apps/details?id=tech.gruponexus.nexus) · [Testar a demonstração](https://gruponexuscorp.github.io/nexus-portfolio/#patrol)
 
-<img src="../imagens/patrol-inicio.png" alt="Tela inicial do Nexus Patrol, com acesso do vigilante e da supervisão" width="260">
+![Entrada do app, área de supervisão e painel de ocorrências](../imagens/patrol-app.png)
 
 ## O problema
 
@@ -15,7 +15,8 @@ Ronda anotada em papel não prova que o vigilante passou pelo local, e a supervi
 - Grava o percurso da jornada e mostra a rota no mapa
 - Continua funcionando sem internet e sincroniza depois
 - Identifica localização simulada e mantém o registro original para conferência
-- Gera relatórios em PDF para a supervisão
+- Reúne postos, rotas, pendências e ocorrências na área de supervisão
+- Gera relatórios em PDF
 
 ![Demonstração do percurso de uma ronda, com dados fictícios](../imagens/patrol-demo.png)
 
@@ -30,6 +31,6 @@ Flutter, Dart, SQLite criptografado (SQLCipher), Supabase, PostgreSQL, Edge Func
 
 ---
 
-Código-fonte privado. © Nexus Tech. Todos os direitos reservados. As telas usam dados fictícios ou de teste.
+Código-fonte privado. © Nexus Tech. Todos os direitos reservados. A empresa cliente não é identificada nas telas, e a demonstração do percurso usa dados fictícios.
 
 [← Voltar ao portfólio](../README.md)
