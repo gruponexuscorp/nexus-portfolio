@@ -4,7 +4,7 @@ Desenvolvedor Full Stack com IA e fundador da Nexus Tech. Crio aplicativos e sis
 
 A inteligência artificial escreve a maior parte do código. Eu defino o problema, as regras de negócio, a arquitetura e a segurança, e depois testo, valido e publico.
 
-**Tecnologias dos projetos:** Flutter, Dart, React Native, React, TypeScript, Kotlin, Node.js, Cloudflare Workers, Supabase, PostgreSQL, SQLite
+**Tecnologias dos projetos:** Flutter, Dart, React Native, React, Next.js, TypeScript, Kotlin, Node.js, Cloudflare Workers, Supabase, PostgreSQL, SQLite
 
 ## Projetos
 
@@ -17,9 +17,27 @@ A inteligência artificial escreve a maior parte do código. Eu defino o problem
 | [Nexus Frota](projetos/nexus-frota.md) | Uso, custos e localização de veículos | Em implantação |
 | [Nexus Agenda](projetos/nexus-agenda.md) | Agendamento online e lembretes por WhatsApp | [No ar](https://agenda.gruponexus.tech) |
 | [Nexus Sofía](projetos/nexus-sofia.md) | Atendimento por WhatsApp com IA, em 6 idiomas | Em homologação |
+| [Nexus Escala](projetos/nexus-escala.md) | Escalas de trabalho e cobertura de postos | Em desenvolvimento |
 | [Nexus Call](projetos/nexus-call.md) | Bloqueio de chamadas no Android | Em desenvolvimento |
 
-![Painel do Nexus Frota, com dados de teste](imagens/frota-painel.png)
+## Telas
+
+| Nexus Auto | Nexus Frota |
+|---|---|
+| [![Painel de TV do Nexus Auto](imagens/auto-painel-tv.png)](projetos/nexus-auto.md) | [![Painel do Nexus Frota](imagens/frota-painel.png)](projetos/nexus-frota.md) |
+
+| Nexus Sofía | Nexus Escala |
+|---|---|
+| [![Conversas da Nexus Sofía](imagens/sofia-conversa.png)](projetos/nexus-sofia.md) | [![Escala gerada no Nexus Escala](imagens/escala-grade.png)](projetos/nexus-escala.md) |
+
+## Como trabalho
+
+1. **Entendo a operação** com quem vai usar o sistema.
+2. **Defino regras, arquitetura e segurança** antes de pedir código à IA.
+3. **Testo e homologo** com dados fictícios e usuários piloto.
+4. **Publico e acompanho**, corrigindo sem quebrar o que já funciona.
+
+O método de segurança que uso está aberto: [Vibe Security Framework](https://github.com/gruponexuscorp/vibe-security-framework), com 99 controles para software feito com apoio de IA.
 
 ## Demonstrações
 
